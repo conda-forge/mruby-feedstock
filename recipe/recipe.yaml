@@ -1,5 +1,5 @@
 context:
-  version: "4.1.0"
+  version: "4.1.1"
   prism_commit: c0e37816e97e23e92524a4070e1b99a4025bc63f
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   - url: https://github.com/mruby/mruby/archive/refs/tags/${{ version }}.tar.gz
-    sha256: 4785adffb6d77ef14d3a4ae443e91304e751c1d4bb02d84ee5ff134635fac6e2
+    sha256: 05e20d99966fc91852accbd1fd285152ca33cc64d5f3274e608cff96c329c377
   # GitHub's mruby archive omits the Prism submodule.
   - url: https://github.com/ruby/prism/archive/${{ prism_commit }}.tar.gz
     sha256: 1d90fcd65f78c361d8fb1f9a835611e3f48c1816471feed6764204f037f73383
